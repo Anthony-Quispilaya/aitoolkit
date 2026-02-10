@@ -1,0 +1,42 @@
+{
+  "url": "https://youtube.com",
+  "domain": "youtube.com",
+  "sessions": {
+    "desktop": {
+      "id": "3ec46a7d740b",
+      "dir": "/home/anthony/aitoolkit/research_library/sites/workspaces/default/youtube.com/2026-02-08T111810Z_3ec46a7d740b"
+    },
+    "mobile": {
+      "id": "d156173757d4",
+      "dir": "/home/anthony/aitoolkit/research_library/sites/workspaces/default/youtube.com/2026-02-08T111812Z_d156173757d4"
+    }
+  },
+  "components": [
+    {
+      "name": "header",
+      "selector": "header",
+      "suggested_component": "Header"
+    },
+    {
+      "name": "nav",
+      "selector": "nav",
+      "suggested_component": "Nav"
+    },
+    {
+      "name": "block_01",
+      "selector": "ytd-app",
+      "suggested_component": "Block01",
+      "bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 900
+      }
+    },
+    {
+      "name": "footer",
+      "selector": "footer",
+      "suggested_component": "Footer"
+    }
+  ]
+}

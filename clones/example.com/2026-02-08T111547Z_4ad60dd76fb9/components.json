@@ -1,0 +1,42 @@
+{
+  "url": "https://example.com",
+  "domain": "example.com",
+  "sessions": {
+    "desktop": {
+      "id": "fc9d46ded611",
+      "dir": "/home/anthony/aitoolkit/research_library/sites/workspaces/default/example.com/2026-02-08T111547Z_fc9d46ded611"
+    },
+    "mobile": {
+      "id": "ec45ce874faf",
+      "dir": "/home/anthony/aitoolkit/research_library/sites/workspaces/default/example.com/2026-02-08T111548Z_ec45ce874faf"
+    }
+  },
+  "components": [
+    {
+      "name": "header",
+      "selector": "header",
+      "suggested_component": "Header"
+    },
+    {
+      "name": "nav",
+      "selector": "nav",
+      "suggested_component": "Nav"
+    },
+    {
+      "name": "block_01",
+      "selector": "div",
+      "suggested_component": "Block01",
+      "bbox": {
+        "x": 288,
+        "y": 135,
+        "w": 864,
+        "h": 109
+      }
+    },
+    {
+      "name": "footer",
+      "selector": "footer",
+      "suggested_component": "Footer"
+    }
+  ]
+}

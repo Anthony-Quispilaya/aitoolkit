@@ -1,0 +1,15 @@
+{
+  "notes": [
+    "This is an inventory of discovered asset URLs; no assets are copied by default.",
+    "If you have explicit rights, you may download/replace assets separately."
+  ],
+  "css_links": [],
+  "assets": [
+    {
+      "kind": "link",
+      "url": "https://iana.org/domains/example",
+      "tag": "a",
+      "attr": "href"
+    }
+  ]
+}

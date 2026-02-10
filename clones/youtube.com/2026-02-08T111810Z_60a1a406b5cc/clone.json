@@ -1,0 +1,33 @@
+{
+  "id": "60a1a406b5cc",
+  "created_at": "2026-02-08T111810Z",
+  "url": "https://youtube.com",
+  "domain": "youtube.com",
+  "desktop_session_id": "3ec46a7d740b",
+  "mobile_session_id": "d156173757d4",
+  "source_metadata": {
+    "id": "3ec46a7d740b",
+    "workspace": "default",
+    "domain": "youtube.com",
+    "url": "https://youtube.com",
+    "created_at": "2026-02-08T11:18:10+00:00Z",
+    "engine": null,
+    "options": {
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "device_scale_factor": 1
+      },
+      "full_page": true,
+      "above_fold": true,
+      "selector": null,
+      "sections_auto": true,
+      "wait_until": "load",
+      "delay_ms": 0,
+      "image_format": "png",
+      "timeout_ms": 60000,
+      "save_dom": false
+    }
+  }
+}
